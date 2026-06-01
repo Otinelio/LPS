@@ -1,0 +1,1 @@
+import{j as t,L as o}from"./index-BBbt-_g0.js";const n=()=>t.jsxs("div",{className:"pt-40 text-center",children:[t.jsx("h1",{className:"font-display text-3xl text-ivory",children:"Catégorie introuvable"}),t.jsx(o,{to:"/catalogue",className:"btn-outline-gold mt-6",children:"Voir le catalogue"})]});export{n as notFoundComponent};

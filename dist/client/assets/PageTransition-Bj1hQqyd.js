@@ -1,0 +1,1 @@
+import{j as t,m as a}from"./index-BBbt-_g0.js";function n({children:i}){return t.jsx(a.div,{initial:{opacity:0,y:20},animate:{opacity:1,y:0},exit:{opacity:0,y:-10},transition:{duration:.4,ease:[.22,1,.36,1]},children:i})}export{n as P};

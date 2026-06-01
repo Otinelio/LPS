@@ -1,0 +1,1 @@
+import{j as r}from"./index-BBbt-_g0.js";import{M as s,w as n}from"./whatsapp-DhSlbBRq.js";function p({message:t,className:a="btn-gold",children:e="Contacter via WhatsApp"}){return r.jsxs("a",{href:n(t),target:"_blank",rel:"noreferrer",className:a,children:[r.jsx(s,{className:"h-4 w-4"}),e]})}export{p as W};
